@@ -1,0 +1,6 @@
+@ListaValidacaoDeDados_HostAddress = http://localhost:5122
+
+GET {{ListaValidacaoDeDados_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
